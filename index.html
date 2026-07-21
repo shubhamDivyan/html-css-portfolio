@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LandingCraft | Custom HTML & CSS Landing Pages</title>
+  <style>
+    /* --- MODERN TRUST-BUILDING STYLES --- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    }
+
+    body {
+      background-color: #0b0f19;
+      color: #f1f5f9;
+      line-height: 1.6;
+      padding: 1.5rem 1rem;
+    }
+
+    /* Container */
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: #161e2e;
+      border: 1px solid #2a364f;
+      border-radius: 20px;
+      padding: 2rem;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid #2a364f;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .brand {
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .brand span {
+      color: #38bdf8;
+    }
+
+    .status {
+      background: rgba(34, 197, 94, 0.15);
+      color: #4ade80;
+      border: 1px solid rgba(34, 197, 94, 0.3);
+      padding: 0.35rem 0.9rem;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    /* Hero */
+    .hero {
+      text-align: center;
+      padding: 2.5rem 1rem 1.5rem;
+    }
+
+    .hero h1 {
+      font-size: 2.3rem;
+      font-weight: 800;
+      margin-bottom: 0.8rem;
+      color: #ffffff;
+      line-height: 1.2;
+    }
+
+    .hero h1 span {
+      color: #38bdf8;
+    }
+
+    .hero p {
+      color: #94a3b8;
+      font-size: 1.05rem;
+      max-width: 620px;
+      margin: 0 auto 1.8rem;
+    }
+
+    .cta-group {
+      display: flex;
+      justify-content: center;
+    }
+
+    .btn-primary {
+      background: #0284c7;
+      color: #ffffff;
+      padding: 0.9rem 2.2rem;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1rem;
+      transition: all 0.2s ease;
+      box-shadow: 0 4px 15px rgba(2, 132, 199, 0.4);
+    }
+
+    .btn-primary:hover {
+      background: #0369a1;
+      transform: translateY(-2px);
+    }
+
+    /* Trust Highlights / Guarantee Bar */
+    .trust-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin: 2rem 0;
+      background: #0f172a;
+      padding: 1.2rem;
+      border-radius: 12px;
+      border: 1px solid #1e293b;
+    }
+
+    .trust-item {
+      text-align: center;
+    }
+
+    .trust-item h4 {
+      font-size: 0.95rem;
+      color: #f1f5f9;
+      margin-bottom: 0.2rem;
+    }
+
+    .trust-item p {
+      font-size: 0.8rem;
+      color: #64748b;
+    }
+
+    /* Section Titles */
+    .section-title {
+      font-size: 1.3rem;
+      margin: 2.5rem 0 1.2rem;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    /* Projects Grid */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.2rem;
+    }
+
+    .project-card {
+      background: #0f172a;
+      border: 1px solid #1e293b;
+      border-radius: 14px;
+      padding: 1.4rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: all 0.2s ease;
+    }
+
+    .project-card:hover {
+      border-color: #38bdf8;
+      transform: translateY(-3px);
+    }
+
+    .project-card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 0.4rem;
+      color: #ffffff;
+    }
+
+    .project-card p {
+      color: #94a3b8;
+      font-size: 0.88rem;
+      margin-bottom: 1rem;
+    }
+
+    .tags {
+      display: flex;
+      gap: 0.4rem;
+      margin-bottom: 1rem;
+    }
+
+    .tag {
+      font-size: 0.72rem;
+      background: rgba(56, 189, 248, 0.15);
+      color: #38bdf8;
+      padding: 0.2rem 0.5rem;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+
+    .btn-link {
+      display: block;
+      text-align: center;
+      background: #1e293b;
+      color: #38bdf8;
+      border: 1px solid #334155;
+      padding: 0.6rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.88rem;
+      transition: all 0.2s ease;
+    }
+
+    .btn-link:hover {
+      background: #38bdf8;
+      color: #0f172a;
+    }
+
+    /* How It Works (Trust Builder) */
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .process-step {
+      background: #0f172a;
+      border: 1px solid #1e293b;
+      padding: 1.2rem;
+      border-radius: 12px;
+    }
+
+    .step-num {
+      font-size: 0.8rem;
+      font-weight: 800;
+      color: #38bdf8;
+      margin-bottom: 0.3rem;
+    }
+
+    .process-step h4 {
+      font-size: 1rem;
+      color: #ffffff;
+      margin-bottom: 0.3rem;
+    }
+
+    .process-step p {
+      font-size: 0.85rem;
+      color: #94a3b8;
+    }
+
+    /* Footer Box */
+    .contact-box {
+      margin-top: 3rem;
+      padding: 2rem 1rem 1.5rem;
+      border-top: 1px solid #2a364f;
+      text-align: center;
+      background: rgba(15, 23, 42, 0.6);
+      border-radius: 14px;
+    }
+
+    .contact-box h2 {
+      font-size: 1.5rem;
+      margin-bottom: 0.5rem;
+      color: #ffffff;
+    }
+
+    .contact-box p {
+      color: #94a3b8;
+      font-size: 0.95rem;
+      max-width: 550px;
+      margin: 0 auto 1.5rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      .container { padding: 1.2rem; }
+      .hero h1 { font-size: 1.7rem; }
+      header { justify-content: center; text-align: center; }
+      .btn-primary { width: 100%; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    
+    <!-- HEADER -->
+    <header>
+      <div class="brand">🚀 Landing<span>Craft</span></div>
+      <div class="status">🟢 Accepting New Projects</div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <h1>Custom <span>HTML & CSS</span> Landing Pages Built For Your Brand</h1>
+      <p>We craft high-converting, fast-loading, and mobile-friendly websites designed according to your exact requirements and color choices.</p>
+      
+      <div class="cta-group">
+        <a href="https://forms.gle/AZnFgRAJ242iG7d89" target="_blank" class="btn-primary">📋 Fill Project Requirement Form</a>
+      </div>
+    </section>
+
+    <!-- TRUST BADGES -->
+    <div class="trust-bar">
+      <div class="trust-item">
+        <h4>⚡ Ultra Fast</h4>
+        <p>Pure HTML/CSS code with zero lag</p>
+      </div>
+      <div class="trust-item">
+        <h4>📱 100% Mobile Ready</h4>
+        <p>Looks great on all screens</p>
+      </div>
+      <div class="trust-item">
+        <h4>🎨 Custom Color Scheme</h4>
+        <p>Built with your favorite colors</p>
+      </div>
+    </div>
+
+    <!-- HOW IT WORKS (BUILD TRUST) -->
+    <h2 class="section-title">⚙️ How It Works</h2>
+    <div class="process-grid">
+      <div class="process-step">
+        <div class="step-num">STEP 01</div>
+        <h4>Fill The Form</h4>
+        <p>Tell us your website details and choose your favorite color theme.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">STEP 02</div>
+        <h4>We Build & Preview</h4>
+        <p>We design your landing page using custom HTML & CSS and show you a preview.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">STEP 03</div>
+        <h4>Final Launch</h4>
+        <p>Once you approve, your website goes live on your domain!</p>
+      </div>
+    </div>
+
+    <!-- PROJECTS SHOWCASE -->
+    <h2 class="section-title">📂 Sample Projects</h2>
+    
+    <div class="projects-grid">
+      
+      <!-- TravelingGo -->
+      <article class="project-card">
+        <div>
+          <h3>✈️ TravelingGo</h3>
+          <p>A modern travel agency landing page with clean booking sections and responsive layout.</p>
+          <div class="tags">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS Grid</span>
+          </div>
+        </div>
+        <a href="https://travel-go-blush.vercel.app/" target="_blank" class="btn-link">View Live Site →</a>
+      </article>
+
+      <!-- UrbanBit -->
+      <article class="project-card">
+        <div>
+          <h3>🏢 UrbanBit</h3>
+          <p>A sleek corporate landing page showcasing modern typography and product features.</p>
+          <div class="tags">
+            <span class="tag">HTML5</span>
+            <span class="tag">Flexbox</span>
+          </div>
+        </div>
+        <a href="https://urbanbite-resturant-website-using-h.vercel.app/" target="_blank" class="btn-link">View Live Site →</a>
+      </article>
+
+      <!-- AI Landing Page -->
+      <article class="project-card">
+        <div>
+          <h3>🤖 AI Landing Page</h3>
+          <p>A futuristic product landing page designed for modern AI tools and software startups.</p>
+          <div class="tags">
+            <span class="tag">HTML/CSS</span>
+            <span class="tag">Responsive</span>
+          </div>
+        </div>
+        <a href="https://landingaipage.netlify.app/" target="_blank" class="btn-link">View Live Site →</a>
+      </article>
+
+    </div>
+
+    <!-- REQUIREMENT FORM / FOOTER -->
+    <footer class="contact-box">
+      <h2>Ready To Get Your Own Website?</h2>
+      <p>Fill out our simple requirement form with your project details and favorite color theme to get started.</p>
+      
+      <div class="cta-group">
+        <a href="https://forms.gle/AZnFgRAJ242iG7d89" target="_blank" class="btn-primary">Start Your Project Now</a>
+      </div>
+    </footer>
+
+  </div>
+
+</body>
+</html>
